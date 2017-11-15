@@ -20,6 +20,8 @@ Size | Time (seconds) | Solution
   |      | Solution : [(0, 'aa'), (2, 'ae')]
   |      | Solution : [(0, 'aa'), (3, 'ah')]
 3 | 0.11 | Solution : [(0, 'aah'), (305, 'gnu'), (0, 'aah')]
-4 |  170 | Solution : olution : [(0, 'aahs'), (5, 'abet'), (1388, 'heme'), (3039, 'stem')]
-5 |      |
+4 |  155 (4 threads) | Solution : [(0, 'aahs'), (5, 'abet'), (1388, 'heme'), (3039, 'stem')]
+4 |  170 (8 threads) | 
+4 |  172 (16 threads) | 
+4 | 195  (32 threads) |
 
