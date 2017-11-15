@@ -16,9 +16,9 @@ Solution times
 Size | Time (seconds) | Solution
 ------------ | ------------- | --------------
 2 | 0.04 | Solution : [(0, 'aa'), (0, 'aa')]
-  |      | Solution : [(0, 'aa'), (1, 'ad')]
-  |      | Solution : [(0, 'aa'), (2, 'ae')]
-  |      | Solution : [(0, 'aa'), (3, 'ah')]
+2 |      | Solution : [(0, 'aa'), (1, 'ad')]
+2 |      | Solution : [(0, 'aa'), (2, 'ae')]
+2 |      | Solution : [(0, 'aa'), (3, 'ah')]
 3 | 0.11 | Solution : [(0, 'aah'), (305, 'gnu'), (0, 'aah')]
 4 |  155 (4 threads) | Solution : [(0, 'aahs'), (5, 'abet'), (1388, 'heme'), (3039, 'stem')]
 4 |  170 (8 threads) | 
